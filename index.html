@@ -68,13 +68,175 @@
     <link href="https://fonts.googleapis.com/css?family=Saira+Extra+Condensed:500,700" rel="stylesheet"
         type="text/css" />
     <link href="https://fonts.googleapis.com/css?family=Muli:400,400i,800,800i" rel="stylesheet" type="text/css" />
+    <link href="https://fonts.googleapis.com/css?family=JetBrains+Mono:400,700" rel="stylesheet" type="text/css" />
     <!-- Core theme CSS (includes Bootstrap)-->
     <link href="css/styles.css" rel="stylesheet" />
+    <!-- Tema Koding: gaya editor (palet VS Code, font monospace) -->
+    <style>
+        :root {
+            --kode-bg: #1e1e1e;
+            --kode-panel: #252526;
+            --kode-teks: #d4d4d4;
+            --kode-redup: #9da7b3;
+            --kode-aksen: #569cd6;
+            --kode-hijau: #4ec9b0;
+            --kode-kuning: #dcdcaa;
+            --kode-garis: #3a3d41;
+        }
+
+        body {
+            background-color: var(--kode-bg);
+            color: var(--kode-teks);
+        }
+
+        .bg-primary {
+            background-color: var(--kode-panel) !important;
+        }
+
+        #sideNav {
+            border-right: 1px solid var(--kode-garis);
+        }
+
+        h1,
+        h2,
+        h3,
+        .subheading,
+        #sideNav .navbar-nav .nav-link {
+            font-family: "JetBrains Mono", monospace;
+        }
+
+        h1,
+        h2,
+        h3 {
+            color: #ffffff;
+        }
+
+        h2::before {
+            content: "// ";
+            color: var(--kode-hijau);
+        }
+
+        .text-primary {
+            color: var(--kode-aksen) !important;
+        }
+
+        a {
+            color: var(--kode-aksen);
+        }
+
+        a:hover {
+            color: #9cdcfe;
+        }
+
+        .subheading {
+            color: var(--kode-kuning);
+            text-transform: none;
+            letter-spacing: 0;
+        }
+
+        p,
+        li,
+        .lead {
+            color: var(--kode-teks);
+        }
+
+        hr {
+            border-color: var(--kode-garis);
+            opacity: 1;
+        }
+
+        #sideNav .navbar-nav .nav-item .nav-link {
+            color: var(--kode-redup);
+        }
+
+        #sideNav .navbar-nav .nav-item .nav-link:hover {
+            color: #ffffff;
+        }
+
+        #sideNav .navbar-nav .nav-item .nav-link.active {
+            color: #ffffff;
+            background-color: #37373d;
+            box-shadow: inset 3px 0 0 var(--kode-aksen);
+        }
+
+        .img-profile {
+            border-color: rgba(86, 156, 214, 0.5) !important;
+        }
+
+        .social-icon {
+            background-color: #333333;
+            color: var(--kode-teks);
+        }
+
+        .social-icon:hover {
+            background-color: var(--kode-aksen);
+            color: #ffffff;
+        }
+
+        .dev-icons {
+            color: var(--kode-redup);
+        }
+
+        .btn-primary {
+            background-color: #0e639c;
+            border-color: #0e639c;
+        }
+
+        .btn-primary:hover {
+            background-color: #1177bb;
+            border-color: #1177bb;
+        }
+
+        ::selection {
+            background-color: #264f78;
+            color: #ffffff;
+        }
+
+        .titik-jendela {
+            gap: 8px;
+            padding: 0.5rem 0 1rem;
+            justify-content: center;
+        }
+
+        .titik-jendela span {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            display: block;
+        }
+
+        .titik-jendela .merah {
+            background-color: #ff5f56;
+        }
+
+        .titik-jendela .kuning {
+            background-color: #ffbd2e;
+        }
+
+        .titik-jendela .hijau {
+            background-color: #27c93f;
+        }
+
+        #about h1::after {
+            content: "▌";
+            color: var(--kode-aksen);
+            animation: kode-kedip 1.1s steps(1) infinite;
+        }
+
+        @keyframes kode-kedip {
+            50% {
+                opacity: 0;
+            }
+        }
+    </style>
 </head>
 
 <body id="page-top">
     <!-- Navigation-->
     <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top" id="sideNav">
+        <div class="titik-jendela d-none d-lg-flex" aria-hidden="true">
+            <span class="merah"></span><span class="kuning"></span><span class="hijau"></span>
+        </div>
         <a class="navbar-brand js-scroll-trigger" href="#page-top">
             <span class="d-block d-lg-none">Muchamad Ainul Rokhman</span>
             <span class="d-none d-lg-block"><img class="img-fluid img-profile rounded-circle mx-auto mb-2"
